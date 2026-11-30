@@ -35,6 +35,10 @@ que yo confirme, y por último lo que diga mi web.
 ## Cómo nombrarme
 
 Firmo **Francisco J. Padilla** o **Francisco Padilla**, nunca «Fran Padilla».
+Tampoco como nombre alternativo para buscadores: la norma no tiene excepciones.
+
+Mi correo público es **frandocencia67@gmail.com**, el que va con el dominio.
+`padillaglez@gmail.com` es mi cuenta de GitHub y no debe aparecer en la web.
 
 **No nombres a la cooperativa** donde trabajé: di «una cooperativa farmacéutica
 de Tenerife» o «distribución farmacéutica».
