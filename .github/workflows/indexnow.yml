@@ -48,12 +48,18 @@ jobs:
           if [ -z "$antes" ] || [ "$antes" = "0000000000000000000000000000000000000000" ] \
              || ! git cat-file -e "$antes^{commit}" 2>/dev/null; then
             echo "Sin commit anterior utilizable: mando todas las páginas del sitemap."
-            grep -o 'https://[^<]*\.html' sitemap.xml | sort -u > urls.txt
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's|</\?loc>||g' | sort -u > urls.txt
           else
+            # index.html se publica como la portada «/», que es su URL canónica.
             git diff --name-only --diff-filter=d "$antes" "${{ github.sha }}" \
               | grep '\.html$' \
-              | sed "s|^|https://${DOMINIO}/|" \
-              | sort -u > urls.txt
+              | sed -e 's|^index\.html$||' -e "s|^|https://${DOMINIO}/|" \
+              | sort -u > candidatas.txt || true
+
+            # Solo se avisa de lo que está en el sitemap. Así quedan fuera
+            # 404.html, aviso-legal.html y privacidad.html, que son noindex.
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's|</\?loc>||g' | sort -u > sitemap.txt
+            comm -12 candidatas.txt sitemap.txt > urls.txt
           fi
 
           echo "cuantas=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
