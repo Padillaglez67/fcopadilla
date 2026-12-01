@@ -1,0 +1,118 @@
+name: Avisar a IndexNow
+
+# Cuando cambia una página, avisa a los buscadores que hablan IndexNow —Bing,
+# Yandex, Seznam, Naver— en lugar de esperar a que pasen a mirar. Una ficha
+# corregida se reindexa en horas en vez de en semanas.
+#
+# Google NO usa IndexNow. Para Google sigue mandando Search Console.
+#
+# Gratis y sin cuenta: IndexNow no tiene registro. La verificación es el
+# fichero de la clave, que está publicado en la raíz de la web. Por eso la
+# clave va aquí a la vista y no en un secreto del repositorio: es pública a
+# propósito.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '**.html'
+  workflow_dispatch:   # para lanzarlo a mano desde la pestaña Actions
+
+permissions:
+  contents: read
+
+env:
+  DOMINIO: frandocencia.com
+  CLAVE: 1690bed8f4a71cba18d598954f3f1dc1
+
+jobs:
+  avisar:
+    name: Enviar las paginas cambiadas
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # hace falta el historial para ver qué cambió
+
+      - name: Ver qué páginas han cambiado
+        id: cambios
+        run: |
+          set -euo pipefail
+          antes="${{ github.event.before }}"
+
+          # En un lanzamiento a mano, o si el commit anterior no existe
+          # (rama nueva, historial reescrito), se manda el sitemap entero.
+          if [ -z "$antes" ] || [ "$antes" = "0000000000000000000000000000000000000000" ] \
+             || ! git cat-file -e "$antes^{commit}" 2>/dev/null; then
+            echo "Sin commit anterior utilizable: mando todas las páginas del sitemap."
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's|</\?loc>||g' | sort -u > urls.txt
+          else
+            # index.html se publica como la portada «/», que es su URL canónica.
+            git diff --name-only --diff-filter=d "$antes" "${{ github.sha }}" \
+              | grep '\.html$' \
+              | sed -e 's|^index\.html$||' -e "s|^|https://${DOMINIO}/|" \
+              | sort -u > candidatas.txt || true
+
+            # Solo se avisa de lo que está en el sitemap. Así quedan fuera
+            # 404.html, aviso-legal.html y privacidad.html, que son noindex.
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's|</\?loc>||g' | sort -u > sitemap.txt
+            comm -12 candidatas.txt sitemap.txt > urls.txt
+          fi
+
+          echo "cuantas=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+          echo "Páginas a enviar:"
+          cat urls.txt
+
+      - name: Esperar a que GitHub Pages publique
+        if: steps.cambios.outputs.cuantas != '0'
+        run: |
+          set -euo pipefail
+          # IndexNow comprueba el fichero de la clave antes de aceptar nada.
+          # GitHub Pages tarda un rato en desplegar, así que se espera.
+          for i in $(seq 1 30); do
+            if [ "$(curl -fsS "https://${DOMINIO}/${CLAVE}.txt" || true)" = "$CLAVE" ]; then
+              echo "La clave ya responde en la web. Esperando 30 s más a que asiente el resto."
+              sleep 30
+              exit 0
+            fi
+            echo "Intento $i: la clave todavía no responde. Espero 20 s."
+            sleep 20
+          done
+          echo "::error::El fichero ${CLAVE}.txt no responde en https://${DOMINIO}/ después de 10 minutos."
+          echo "::error::Sin él IndexNow rechaza el envío. Comprueba que el fichero está en master."
+          exit 1
+
+      - name: Enviar a IndexNow
+        if: steps.cambios.outputs.cuantas != '0'
+        run: |
+          set -euo pipefail
+          # jq construye el JSON, que así ni las comillas ni los acentos lo rompen.
+          jq -n \
+            --arg host "$DOMINIO" \
+            --arg key "$CLAVE" \
+            --arg loc "https://${DOMINIO}/${CLAVE}.txt" \
+            --rawfile urls urls.txt \
+            '{host: $host, key: $key, keyLocation: $loc,
+              urlList: ($urls | split("\n") | map(select(length > 0)))}' > envio.json
+
+          codigo=$(curl -sS -o respuesta.txt -w '%{http_code}' \
+            -X POST 'https://api.indexnow.org/IndexNow' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data @envio.json)
+
+          echo "IndexNow respondió $codigo"
+          cat respuesta.txt || true
+
+          # 200 aceptado, 202 aceptado y pendiente de validar la clave.
+          case "$codigo" in
+            200|202) echo "Enviadas ${{ steps.cambios.outputs.cuantas }} páginas." ;;
+            *) echo "::error::IndexNow devolvió $codigo. 403 suele ser la clave mal publicada; 422, una URL que no es de este dominio."
+               exit 1 ;;
+          esac
+
+      - name: Nada que enviar
+        if: steps.cambios.outputs.cuantas == '0'
+        run: echo "Este push no tocó ninguna página .html. No se envía nada."
