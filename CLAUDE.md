@@ -51,9 +51,10 @@ corrige la web**.
 
 - En materiales públicos firma **Francisco J. Padilla** o **Francisco Padilla**.
   No «Fran Padilla».
-  *(Excepción actual, pendiente de su decisión: `index.html` lo incluye en el
-  `alternateName` del JSON-LD, porque «fran padilla» aparece como búsqueda real
-  en Search Console. Es un dato para el buscador, no una firma.)*
+  *(Decidido el 30/11/2026: «Fran Padilla» sale también del `alternateName` del
+  JSON-LD de `index.html`. La norma no tiene excepciones.)*
+- El **correo público es `frandocencia67@gmail.com`**, el que va con el dominio.
+  `padillaglez@gmail.com` es su cuenta de GitHub y no aparece en la web.
 - **Nunca se nombra a la cooperativa** donde trabajó. Se dice «una cooperativa
   farmacéutica de Tenerife» o «distribución farmacéutica».
 - Se distingue siempre entre:
