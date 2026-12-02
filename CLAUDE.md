@@ -129,6 +129,21 @@ porque no avisa.
   sitio hay que servirlo en local, que es lo que hace la auditoría.
 - Hay una rama `media-instagram` que aloja imágenes para Buffer. **No se mezcla
   jamás con `master`**: si llegara, esas imágenes se publicarían en la web.
+- **Apps Script contra una API de Google no basta con declarar el permiso.** Se
+  probó con Search Console el 2/12/2026: aun con `webmasters.readonly` en el
+  `appsscript.json`, da 403 porque la API está apagada en el proyecto interno
+  que Google asigna a cada script, y ese proyecto está oculto. Hizo falta crear
+  un proyecto propio en Google Cloud **sin cuenta de facturación**, activar ahí
+  la API, dejar la pantalla de permisos en modo prueba con su Gmail como único
+  usuario, y vincularlo al script. Search Console no está entre los servicios
+  integrados de Apps Script, así que por ahí no hay atajo. Si un 403 no se
+  explica, hay que **imprimir la respuesta literal de Google**: fue lo que
+  destapó el problema.
+- **Lo que corre en la hoja «Search Console · frandocencia» no es el `.gs` que
+  se escribió aquí.** Lo rehízo la extensión de Chrome y quedó mejor: pestañas
+  `Resumen`, `Días`, `Consultas` y `Páginas`, ventana de 90 días y función
+  programada `volcadoProgramado`. El código bueno está en el editor de Apps
+  Script, no en el fichero del scratchpad.
 
 ## 9 · Al escribir
 
