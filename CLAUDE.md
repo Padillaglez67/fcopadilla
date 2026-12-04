@@ -118,6 +118,19 @@ En Typefully hay que distinguir `scheduled` de `planned`: una publicación
 su fecha no da error, simplemente no ha salido. Hay que comprobarlo a propósito
 porque no avisa.
 
+**Tope de 7 publicaciones al mes en LinkedIn.** Decidido por él el 4/12/2026.
+El plan gratuito de Typefully tiene un límite mensual que **no se puede
+comprobar**: no hay contador de publicaciones en la aplicación —en Ajustes y
+Facturación solo se ve el consumo de IA— y las fuentes de fuera dicen unas 10
+al mes y otras 15. Siete deja margen de sobra bajo cualquiera de las dos
+cifras. Antes de programar nada en LinkedIn, **se cuentan las que ya hay ese
+mes**, publicadas y programadas, y si la nueva llega a ocho, no se programa:
+se propone otra fecha.
+
+Instagram es distinto y no tiene ese problema: Buffer gratuito permite **10 en
+cola por canal a la vez, no al mes**, y el hueco se libera en cuanto una sale.
+A dos por semana no se toca nunca ese tope.
+
 ## 8 · Entorno
 
 - **Playwright y Chromium están en `python3.13`**, no en `python3` (3.11). Con
