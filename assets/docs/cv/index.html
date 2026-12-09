@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=816">
+<meta name="robots" content="noindex, nofollow">
+<title>CV · Francisco Javier Padilla González</title>
+<!--
+  Version publica del curriculo, sin telefono. Se imprime desde el navegador
+  en tamano carta (8,5 x 11 pulgadas) sin margenes y con graficos de fondo.
+  No se enlaza desde el sitio y lleva noindex: no es una pagina del sitio,
+  es el fuente del PDF.
+-->
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root{
+    --tinta:#15161a;
+    --rojo:#e23b2e;
+    --gris:#5d6068;
+    --grisc:#8b8e95;
+    --papel:#f3f2ef;
+    --linea:#d9d7d2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--papel)}
+  body{
+    width:8.5in;height:11in;
+    font-family:"Inter","Inter Display",system-ui,sans-serif;
+    color:var(--tinta);
+    font-size:6.35pt;line-height:1.28;
+    padding:25pt 30pt 16pt;
+    -webkit-font-smoothing:antialiased;
+    display:flex;flex-direction:column;
+    /* sin ligaduras ni alternativas contextuales: si no, Chromium escribe los
+       guiones y los paréntesis como glifos de uso privado y los lectores
+       automáticos de currículos extraen basura en vez de texto */
+    font-variant-ligatures:none;
+    font-feature-settings:"liga" 0,"calt" 0,"dlig" 0;
+  }
+  b,strong{font-weight:700}
+
+  /* ---------- cabecera ---------- */
+  .cab{display:flex;gap:16pt;align-items:flex-start}
+  .cab__txt{flex:1;min-width:0}
+  .rotulo{
+    color:var(--rojo);font-size:5.9pt;font-weight:700;
+    letter-spacing:.11em;text-transform:uppercase;line-height:1.5;
+  }
+  .nombre{
+    font-family:"Inter Display","Inter",sans-serif;
+    font-weight:900;font-size:25pt;letter-spacing:-.024em;
+    line-height:1.02;margin:4pt 0 5pt;
+  }
+  .contacto{
+    display:flex;flex-wrap:wrap;gap:0 13pt;
+    font-size:6pt;color:var(--gris);font-weight:500;
+  }
+  .foto{
+    width:54pt;height:68pt;object-fit:cover;flex:none;
+    filter:grayscale(1) contrast(1.06);
+  }
+
+  /* ---------- cifras ---------- */
+  .cifras{
+    display:flex;margin:10pt 0 8.5pt;
+    border-top:1.4pt solid var(--tinta);border-bottom:.6pt solid var(--linea);
+    padding:6.5pt 0 5.5pt;
+  }
+  .cifra{flex:1;padding-right:8pt;border-right:.6pt solid var(--linea)}
+  .cifra:last-child{border-right:0;padding-right:0}
+  .cifra__n{
+    font-family:"Inter Display","Inter",sans-serif;
+    display:block;color:var(--rojo);font-weight:900;
+    font-size:16pt;line-height:1;letter-spacing:-.025em;
+  }
+  .cifra__l{
+    display:block;margin-top:3pt;font-size:4.9pt;font-weight:600;
+    letter-spacing:.085em;text-transform:uppercase;color:var(--gris);line-height:1.3;
+  }
+
+  /* ---------- entradilla ---------- */
+  .intro{display:flex;gap:12pt;margin-bottom:9.5pt;align-items:stretch}
+  .intro p{flex:1;font-size:6.5pt;line-height:1.38;color:#2b2d33}
+  .destaca{
+    width:200pt;flex:none;background:var(--rojo);color:#fff;
+    padding:6pt 8pt;
+  }
+  .destaca__t{
+    font-size:4.6pt;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;opacity:.84;margin-bottom:3pt;white-space:nowrap;
+  }
+  .destaca__c{font-size:6.9pt;font-weight:700;line-height:1.3}
+
+  /* ---------- columnas ---------- */
+  .cols{display:flex;gap:14pt;flex:1;min-height:0}
+  .col{flex:1;min-width:0}
+
+  h2{
+    display:flex;align-items:baseline;gap:5pt;
+    font-size:5.9pt;font-weight:800;letter-spacing:.1em;
+    text-transform:uppercase;
+    border-bottom:1.1pt solid var(--tinta);
+    padding-bottom:2.4pt;margin:0 0 4pt;
+  }
+  h2::before{
+    content:"";width:3.7pt;height:3.7pt;background:var(--rojo);flex:none;
+  }
+  h2 .rango{
+    margin-left:auto;color:var(--rojo);font-size:5.1pt;
+    font-weight:700;letter-spacing:.08em;
+  }
+  section + section{margin-top:7.5pt}
+
+  .fila{display:flex;gap:5pt;margin-bottom:2.3pt;break-inside:avoid}
+  .fila__a{
+    flex:none;width:23pt;color:var(--rojo);font-weight:700;
+    font-size:5.8pt;padding-top:.5pt;letter-spacing:.01em;
+  }
+  .fila__c{flex:1;min-width:0;line-height:1.3}
+  .fila__c b{font-weight:800}
+
+  #complementaria .fila__a{width:36pt}
+
+  .nota{
+    font-size:5.1pt;color:var(--grisc);line-height:1.32;
+    margin-top:3.2pt;
+  }
+
+  /* ---------- herramientas ---------- */
+  .herr{margin-top:8pt}
+  .chips{display:flex;flex-wrap:wrap;gap:3pt;margin-top:4pt}
+  .chip{
+    border:.6pt solid var(--linea);background:#fff;
+    padding:2pt 4.2pt;font-size:5.5pt;font-weight:600;color:#33363c;
+  }
+
+  /* ---------- pie ---------- */
+  .pie{
+    display:flex;flex-wrap:wrap;gap:0 14pt;margin-top:7pt;
+    padding-top:5pt;border-top:1.1pt solid var(--tinta);font-size:5.9pt;
+  }
+  .pie b{font-weight:800}
+  .firma{margin-top:3.2pt;font-size:5pt;color:var(--grisc)}
+</style>
+</head>
+<body>
+
+  <header class="cab">
+    <div class="cab__txt">
+      <p class="rotulo">Docente de Formación Profesional para el Empleo · Logística y almacén · Sistemas informáticos · IA aplicada</p>
+      <h1 class="nombre">Francisco Javier Padilla González</h1>
+      <p class="contacto">
+        <span>frandocencia67@gmail.com</span>
+        <span>frandocencia.com</span>
+        <span>linkedin.com/in/docente-log-tec-inf</span>
+        <span>La Laguna, Tenerife</span>
+      </p>
+    </div>
+    <img class="foto" src="foto.jpg" alt="">
+  </header>
+
+  <div class="cifras">
+    <div class="cifra"><span class="cifra__n">37</span><span class="cifra__l">Años de trayectoria</span></div>
+    <div class="cifra"><span class="cifra__n">9</span><span class="cifra__l">Acreditaciones del SCE</span></div>
+    <div class="cifra"><span class="cifra__n">13</span><span class="cifra__l">Módulos formativos</span></div>
+    <div class="cifra"><span class="cifra__n">270 h</span><span class="cifra__l">Como tutor en Fundae</span></div>
+    <div class="cifra"><span class="cifra__n">25</span><span class="cifra__l">Acciones vía Fundae</span></div>
+    <div class="cifra"><span class="cifra__n">+5.200 h</span><span class="cifra__l">De formación propia</span></div>
+  </div>
+
+  <div class="intro">
+    <p>Docente acreditado por el Servicio Canario de Empleo en nueve certificados y especialidades
+    de logística, almacén e inteligencia artificial, y asesor y evaluador del PEAC por nombramiento
+    del SCE. Treinta y un años de trabajo operativo en almacén automatizado antes de dedicarme al
+    aula, lo que me permite enseñar la operativa después de haberla hecho.</p>
+    <div class="destaca">
+      <p class="destaca__t">Ciclo completo en carretillas elevadoras</p>
+      <p class="destaca__c">Imparto el MF0432_1, certifico la especialidad COML0008 y evalúo el estándar ECP0432_1.</p>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <!-- ══════ columna izquierda ══════ -->
+    <div class="col">
+
+      <section>
+        <h2>Acreditaciones docentes del SCE <span class="rango">2023 — 2026</span></h2>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>COMM0042</b> Personalización de la experiencia del cliente con inteligencia artificial · 60 h</span></div>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>COML0008</b> Conducción de carretillas elevadoras · presencial y teleformación</span></div>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>Asesor y evaluador del PEAC</b> · estándar ECP0432_1, manipular cargas con carretillas elevadoras</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>COML20</b> Actividades básicas de logística de almacén · presencial y teleformación</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>ADGG0208</b> Únicamente el módulo MF0233_2 Ofimática, transversal a numerosos certificados</span></div>
+        <div class="fila"><span class="fila__a">2024</span><span class="fila__c"><b>COML0110</b> Actividades auxiliares de almacén · MF1325_1, MF1326_1 y MF0432_1</span></div>
+        <div class="fila"><span class="fila__a">2024</span><span class="fila__c"><b>COML0309</b> Organización y gestión de almacenes · MF1014_3, MF1015_2 y MF1005_3</span></div>
+        <div class="fila"><span class="fila__a">2024</span><span class="fila__c"><b>COML0210</b> Gestión y control del aprovisionamiento · MF1003_3, MF1004_3 y MF1005_3</span></div>
+        <div class="fila"><span class="fila__a">2024</span><span class="fila__c"><b>COML0209</b> Organización del transporte y la distribución · MF1012_3, MF1013_3 y MF1005_3</span></div>
+        <div class="fila"><span class="fila__a">2023</span><span class="fila__c"><b>COML0109</b> Tráfico de mercancías por carretera · MF0247_3 y MF0248_3</span></div>
+        <p class="nota">Son trece módulos formativos distintos; el MF1005_3 se repite en tres certificados. Los certificados
+        COML0210, COML0209 y COML0109 incluyen el módulo MF1006_2 de inglés profesional, para el que no estoy
+        acreditado. Todas las resoluciones son verificables ante el SCE y puedo aportarlas.</p>
+      </section>
+
+      <section>
+        <h2>Docencia <span class="rango">2023 — 2026</span></h2>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>ICADEPRO</b> — MF1005_3 Optimización de la cadena logística · <b>90 de las 420 h</b> del certificado COML0209 · presencial · programa estatal del Ministerio de Educación, Formación Profesional y Deportes</span></div>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>ICADEPRO</b> — COML20 Actividades básicas de logística de almacén · curso 25-38/007516 · 125 h certificadas por informe firmado del SCE</span></div>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>Akacenter</b> — Formación en Inteligencia Artificial para Empresas (12 h) e IA para Hoteles (8 h)</span></div>
+        <div class="fila"><span class="fila__a">2026</span><span class="fila__c"><b>Akacenter</b> — Organización del almacén (COML019PO), aula virtual · 3 ediciones</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>Grupo EuroCampus</b> — COML0110 Actividades auxiliares de almacén, certificado completo en teleformación · 210 h</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>Asociación Creativa Vilaflor</b> — PIIIL El Roque · MF0233_2 Ofimática · 190 h</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>Grupo Lincea</b> — COML0210 · MF1004_3 y MF1005_3 · 170 h</span></div>
+        <div class="fila"><span class="fila__a">2025</span><span class="fila__c"><b>Hotel Escuela El Mirador</b> — COMT07 Gestión básica de almacén · 20 h</span></div>
+        <div class="fila"><span class="fila__a">24—26</span><span class="fila__c"><b>Carretillas elevadoras</b> — 16 acciones formativas y 120 h registradas en FUNDAE, con Modus Consulting, Urbiola, Kala y ESCOLA</span></div>
+        <div class="fila"><span class="fila__a">24—25</span><span class="fila__c"><b>FPE Europea</b> — Gestión de flotas y rutas (COML0007), función logística y optimización de costes (COML018PO) y factura digital (ADGG022PO)</span></div>
+        <div class="fila"><span class="fila__a">2024</span><span class="fila__c"><b>PFAE Ayuntamiento de Candelaria</b> (Viernes Formación) — Logística y organización en almacenes; gestión administrativa</span></div>
+        <div class="fila"><span class="fila__a">23—24</span><span class="fila__c"><b>Centro de Formación Empresarial AURA</b> — Docencia y administración: atención al público, ofimática, gestión documental de alumnado, SISPECAN, FUNDAE, FUNCATRA y AFCC</span></div>
+        <p class="nota">Las 270 h y las 25 acciones vía FUNDAE descuentan las tres ediciones del COML019PO y las dos del
+        COMT07, que ya van listadas aquí una a una. En el informe de la Fundación Estatal el total como formador o
+        tutor es de 30 acciones formativas y 400 h.</p>
+      </section>
+
+    </div>
+
+    <!-- ══════ columna derecha ══════ -->
+    <div class="col">
+
+      <section>
+        <h2>Trayectoria profesional <span class="rango">1989 — 2021</span></h2>
+        <div class="fila"><span class="fila__a">90—21</span><span class="fila__c"><b>Cooperativa farmacéutica de Tenerife</b> — Dependiente y almacén durante 31 años y 7 meses: control del despacho automático, preparación manual y por radiofrecuencia, reposición de robots SDA, TDA y OSR, usuario SAP</span></div>
+        <div class="fila"><span class="fila__a">16—17</span><span class="fila__c"><b>Última Informática · Héctor Móviles · Fimadac 2000</b> — Técnico informático: redes locales, fibra óptica y cobre</span></div>
+        <div class="fila"><span class="fila__a">05—07</span><span class="fila__c"><b>Rasca y Ayuda</b> — Comercial de ventas: captación, venta y distribución</span></div>
+        <div class="fila"><span class="fila__a">1989</span><span class="fila__c"><b>Galerías Preciados</b> — Vendedor de comercio, Tienda Joven</span></div>
+      </section>
+
+      <section>
+        <h2>Titulación y certificados de profesionalidad</h2>
+        <div class="fila"><span class="fila__a">2023</span><span class="fila__c"><b>Docencia de la Formación Profesional para el Empleo</b> · SSCE0110 · nivel 3 · ICSE · 420 h</span></div>
+        <div class="fila"><span class="fila__a">2022</span><span class="fila__c"><b>Gestión integrada de recursos humanos</b> · ADGD0208 · nivel 3 · FOCAN · 800 h</span></div>
+        <div class="fila"><span class="fila__a">2022</span><span class="fila__c"><b>Organización y gestión de almacenes</b> · COML0309 · nivel 3 · INSFORCAN · 400 h</span></div>
+        <div class="fila"><span class="fila__a">18—24</span><span class="fila__c"><b>Seguridad informática</b> · IFCT0109 · nivel 3 · ESETEC · 430 h de teoría en 2018 y 80 h del módulo de prácticas MP0175 en 2024 · 510 h</span></div>
+        <div class="fila"><span class="fila__a">2017</span><span class="fila__c"><b>Sistemas microinformáticos</b> · IFCT0209 · nivel 2 · Afilca · 610 h</span></div>
+        <div class="fila"><span class="fila__a">2016</span><span class="fila__c"><b>Montaje y mantenimiento de telefonía e infraestructuras de redes locales</b> · nivel 2 · Fuerteventura 2000 · 430 h</span></div>
+        <div class="fila"><span class="fila__a">1988</span><span class="fila__c"><b>FP II Grado Superior</b> — Mantenimiento y servicios a la producción, máquinas y herramientas CNC · CIFP Virgen de Candelaria</span></div>
+      </section>
+
+      <section id="complementaria">
+        <h2>Formación complementaria <span class="rango">40+ acciones · 1989 — 2025</span></h2>
+        <div class="fila"><span class="fila__a">IA</span><span class="fila__c">Inteligencia artificial y automatización inteligente en PYMES · AFS 2025 · 150 h</span></div>
+        <div class="fila"><span class="fila__a">Docencia</span><span class="fila__c">Formación de formadores en e-learning · SSCE075PO · Viernes Formación 2024 · 145 h · Metodología didáctica (80 h) · Evaluación en la formación (40 h) · Tutorización del aprendizaje en la empresa (30 h) · Orientación sociolaboral avanzado (115 h)</span></div>
+        <div class="fila"><span class="fila__a">Ofimática</span><span class="fila__c">Técnico en software ofimático · AURA 2023 · 390 h · Excel aplicado a la gestión comercial (75 h) · Office básico e intermedio</span></div>
+        <div class="fila"><span class="fila__a">Comercio</span><span class="fila__c">Procedimientos básicos en marketing digital y redes sociales (125 h) · Habilidades de comunicación con el cliente para vendedores (50 h) · Vendedor de comercio, Ministerio de Trabajo (200 h)</span></div>
+        <div class="fila"><span class="fila__a">Sistemas</span><span class="fila__c">Junior Level Linux Professional LPI (210 h) · Instalador de fibra óptica · Ciberseguridad (Google e INCIBE) · Cloud computing (EOI) · Desarrollo web y apps móviles (UCM) · Competencias digitales</span></div>
+        <div class="fila"><span class="fila__a">Almacén</span><span class="fila__c">Carnet de operador de carretillas elevadoras · PRL para mozo de almacén · Manipulador de alimentos de alto riesgo · Trabajo en equipo en gestión de almacén</span></div>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="herr">
+    <h2>Herramientas y plataformas</h2>
+    <div class="chips">
+      <span class="chip">SAP</span><span class="chip">Factusol</span><span class="chip">Odoo</span>
+      <span class="chip">Sage</span><span class="chip">HubSpot</span>
+      <span class="chip">Office 365 y Excel · control de inventarios</span>
+      <span class="chip">Moodle y aulas virtuales</span><span class="chip">SISPECAN</span>
+      <span class="chip">FUNDAE</span><span class="chip">FUNCATRA</span><span class="chip">AFCC</span>
+      <span class="chip">Radiofrecuencia y robots SDA, TDA y OSR</span>
+      <span class="chip">Redes locales y fibra óptica</span>
+      <span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">Make</span>
+    </div>
+  </div>
+
+  <div class="pie">
+    <span><b>Idiomas</b> español nativo · inglés B1</span>
+    <span><b>Movilidad</b> carné de conducir y vehículo propio</span>
+    <span><b>Incorporación</b> inmediata, presencial en Canarias o en teleformación</span>
+  </div>
+  <p class="firma">Currículo actualizado en diciembre de 2026. Todas las cifras proceden de documentación original y son verificables.</p>
+
+</body>
+</html>
