@@ -74,6 +74,13 @@ corrige la web**.
 - **Asesor y evaluador del PEAC** en el estándar ECP0432_1 desde junio de 2026.
 - **31 años en logística de almacén**, de 1990 a 2021, en un alta continua.
   Docente desde 2023.
+- **FUNDAE, como formador o tutor: 30 acciones formativas y 400 horas.** De
+  ellas, **16 de carretillas elevadoras, 120 horas**. Contadas una a una sobre
+  el «Informe Global» de la Fundación Estatal del 9/12/2026, apartado FORMADOR
+  Y/O TUTOR. No confundirlo con el apartado PARTICIPANTE del mismo informe, que
+  son 8 acciones y es formación que recibió él, no que impartiera.
+  *(Corregido el 9/12/2026: dos publicaciones decían 25 acciones. Eran 30.)*
+  Ese informe lleva su NIF y nombra a la cooperativa: se lee, no se copia.
 
 ## 5 · Flujo de trabajo
 
@@ -113,6 +120,13 @@ de redes sociales cubre **LinkedIn (Typefully) e Instagram (Buffer)**, no una
 sola. Mirar únicamente la que acaba de publicar deja la mitad sin revisar, y la
 mitad sin revisar es donde se esconde el fallo.
 
+**En la cola puede haber publicaciones que esta sesión no escribió.** Las
+programa otra sesión, o él. Al revisar no basta con mirar la fecha: hay que
+**leer el texto entero de lo que aún no ha salido** y pasarle las normas del
+§9 igual que si fuera recién escrito. El 9/12/2026 apareció así un par
+LinkedIn + Instagram del 8/12 con ocho tildes y eñes rotas dentro de la
+negrita, y con una cifra equivocada. Nada de eso avisa solo.
+
 En Typefully hay que distinguir `scheduled` de `planned`: una publicación
 `planned` tiene fecha pero **no se publica sola** hasta que se confirma. Pasada
 su fecha no da error, simplemente no ha salido. Hay que comprobarlo a propósito
@@ -140,6 +154,15 @@ A dos por semana no se toca nunca ese tope.
   localizarla con glob sobre `/opt/pw-browsers/`, nunca fijarla a mano.
 - El proxy **bloquea frandocencia.com** desde esta sesión. Para comprobar el
   sitio hay que servirlo en local, que es lo que hace la auditoría.
+- **`boe.es` también está bloqueado**, así que la skill
+  `consulta-boletines-oficiales` no puede leer el BOE desde aquí. Las sesiones
+  arrancan en el entorno `Default`, que solo permite `export-download.canva.com`;
+  el entorno `fcopadilla`, que es el guardado para este repositorio, permite
+  `frandocencia.com`, `www.frandocencia.com` y `padillaglez67.github.io`, y
+  **tampoco** boe.es. Una sesión ya arrancada **no se puede cambiar de entorno**.
+  Mientras no se añada el host en Ajustes, la vía que funciona es la que usó él
+  el 9/12/2026: **descargar el PDF del BOE y adjuntarlo**. Se lee igual de bien
+  y evita inventar normativa de memoria.
 - Hay una rama `media-instagram` que aloja imágenes para Buffer. **No se mezcla
   jamás con `master`**: si llegara, esas imágenes se publicarían en la web.
 - **Apps Script contra una API de Google no basta con declarar el permiso.** Se
