@@ -26,7 +26,35 @@ Cada publicación que las usa lleva:
   muestra el aviso «Información de IA» sobre el propio post;
 - un aviso en la segunda línea del pie, antes del corte de «… más».
 
-### 2 · Infografías
+### 2 · Viñetas de cómic generadas con IA
+
+`comic/` — láminas y carruseles con su cara dibujada, estilo cómic, amarillo y rojo.
+
+**Van con `isAiGenerated` a `true`**, igual que las fotos: están generadas con IA y
+aparece él en ellas.
+
+Las originales venían en formatos que Instagram maltrata. Lo que hay aquí ya está
+preparado, todo a **1080 × 1350 (4:5)**:
+
+- `20-ia-logistica.jpg`, `21-errores-carretilla.jpg`, `22-tres-errores-almacen.jpg`
+  son láminas sueltas. Venían a 1055 × 1491, que Instagram recorta unos 86 px por
+  arriba y por abajo y se come el titular. Se les ha añadido **margen negro de 69 px
+  a cada lado** en vez de recortar, así que no se pierde nada.
+- `car17/`, `car18/` y `car19/` son **carruseles**: una viñeta por diapositiva, con la
+  cabecera de la lámina repetida arriba y un contador abajo.
+
+La razón del carrusel es que las láminas de nueve viñetas, publicadas enteras, dejan
+el texto de los bocadillos en menos de 5 px en un móvil. Troceadas, el mismo texto sube
+a unos 11 px y se lee.
+
+`car17` es la excepción y conviene saberlo: sus viñetas son mucho más anchas, así que
+incluso troceadas el texto se queda en unos 6 px. Está subido por si sirve en LinkedIn
+en escritorio, pero **para Instagram no cumple**.
+
+La corrección de una errata: la lámina 20 decía «CREBACIÓN DE CONTENIDO FORMATIVO» en
+la pantalla de la cuarta viñeta. Está arreglada en la copia de aquí.
+
+### 3 · Infografías
 
 `5-mf1005-cierre.png`, `6-mf0233-ofimatica.png`, `7-ofimatica-con-ia.png`,
 `8-valor-anadido.png`
