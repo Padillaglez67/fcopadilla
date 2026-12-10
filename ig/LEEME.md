@@ -40,17 +40,20 @@ preparado, todo a **1080 × 1350 (4:5)**:
   son láminas sueltas. Venían a 1055 × 1491, que Instagram recorta unos 86 px por
   arriba y por abajo y se come el titular. Se les ha añadido **margen negro de 69 px
   a cada lado** en vez de recortar, así que no se pierde nada.
-- `car17/`, `car18/` y `car19/` son **carruseles**: una viñeta por diapositiva, con la
-  cabecera de la lámina repetida arriba y un contador abajo.
+- `car18/`, `car19/` y `car23/` son **carruseles**: una viñeta por diapositiva, con la
+  cabecera repetida arriba y un contador abajo.
 
-La razón del carrusel es que las láminas de nueve viñetas, publicadas enteras, dejan
-el texto de los bocadillos en menos de 5 px en un móvil. Troceadas, el mismo texto sube
-a unos 11 px y se lee.
+La razón del carrusel es que estas láminas, publicadas enteras, dejan el texto de los
+bocadillos en unos 5 px en un móvil. Troceadas, el mismo texto sube a unos 11 px y se lee.
 
-`car17` es la excepción y conviene saberlo: sus viñetas son mucho más anchas, así que
-incluso troceadas el texto se queda en unos 6 px. Está subido por si sirve en LinkedIn
-en escritorio, pero **para Instagram no cumple**.
+`car23` es la mejor de las tres: cinco viñetas, cabecera propia y el texto más grande en
+origen. Sustituye a una versión anterior de la misma idea que estuvo aquí como `car17` y
+que se retiró, porque sus viñetas eran apaisadas y ni troceadas pasaban de 6 px.
 
+Dos erratas corregidas en las copias de aquí, que las originales traían: «CREBACIÓN DE
+CONTENIDO FORMATIVO» en la lámina 20, y «Resolver incidencios» en la segunda viñeta de
+`car23`. Esta última se arregló trasplantando la «a» de «demanda», tres líneas más arriba
+en la misma pantalla, para no desentonar con la tipografía.
 La corrección de una errata: la lámina 20 decía «CREBACIÓN DE CONTENIDO FORMATIVO» en
 la pantalla de la cuarta viñeta. Está arreglada en la copia de aquí.
 
