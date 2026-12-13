@@ -74,6 +74,16 @@ corrige la web**.
 - **Asesor y evaluador del PEAC** en el estándar ECP0432_1 desde junio de 2026.
 - **31 años en logística de almacén**, de 1990 a 2021, en un alta continua.
   Docente desde 2023.
+- **COML20: 250 horas certificadas** por informe firmado del Servicio Canario
+  de Empleo de 13/12/2026. Son dos ediciones de 125 h, y **cada una con un
+  centro distinto**: el curso 25-38/007516 con ICADEPRO SL Unipersonal, del
+  21/04 al 29/05/2026, y el 25-38/008312 con **Proyectos Empresariales
+  Canarios, S.L.**, del 05/10 al 09/11/2026. Él lo confirmó el 13/12/2026.
+  Los dos cursos duran 135 h: las otras 10 son formación transversal ajena al
+  COML20, así que **la especialidad son 125, no 135**.
+  *(Corregido el 13/12/2026: la web daba los dos cursos a ICADEPRO, ponía el
+  4 de noviembre como fin del segundo y solo contaba 125 horas certificadas.)*
+  Ese informe lleva su DNI: se lee, no se copia.
 - **FUNDAE, como formador o tutor: 30 acciones formativas y 400 horas.** De
   ellas, **16 de carretillas elevadoras, 120 horas**. Contadas una a una sobre
   el «Informe Global» de la Fundación Estatal del 9/12/2026, apartado FORMADOR
@@ -185,7 +195,7 @@ A dos por semana no se toca nunca ese tope.
 
 - Castellano, trato de tú, sin autobombo ni frases huecas.
 - Cifras y códigos concretos antes que adjetivos. Un centro no necesita «amplia
-  experiencia», necesita «125 horas certificadas por informe del SCE».
+  experiencia», necesita «250 horas certificadas por informe firmado del SCE».
 - Poner el denominador cuando se dan horas parciales: «90 de las 420 del
   certificado». Blinda la afirmación y es su estilo.
 - **Negrita en LinkedIn:** se usan los caracteres Unicode de sans-serif bold,
