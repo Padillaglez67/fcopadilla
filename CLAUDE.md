@@ -62,6 +62,19 @@ corrige la web**.
   - **especialidad impartida** — la ha dado, con expediente
   - **horas certificadas** — hay informe firmado del SCE que las acredita
   Escribir «certificadas» sin informe firmado es afirmar un papel que no existe.
+- **«Certificado de profesionalidad» y «certificado profesional» no son lo
+  mismo, y los dos son correctos en su sitio.** Sus **nueve acreditaciones son
+  del Servicio Canario de Empleo** y lo son de **certificados de
+  profesionalidad**: ahí no se toca el nombre. Cuando la acción formativa la
+  convoca **Educación**, con el **Real Decreto 659/2023**, esa misma formación
+  se llama **certificado profesional** y se ordena por **grados**. La edición
+  del MF1005_3 que impartió en ICADEPRO, de noviembre y diciembre de 2026, fue
+  un **certificado profesional de Grado C**; así lo dice su acta de evaluación
+  final. Él lo confirmó el 14/12/2026. **No se renombra la web entera:** cada
+  sitio lleva el nombre que le toca.
+- **La fecha de cierre de un acta la pone el centro, no él.** Él firma con
+  certificado digital y lo que consta es la fecha de la firma. Una casilla de
+  cierre en blanco no es un fallo suyo y no hay que avisarle de ella.
 
 ## 4 · Datos verificados del perfil
 
