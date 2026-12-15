@@ -104,8 +104,9 @@ corrige la web**.
   son 8 acciones y es formación que recibió él, no que impartiera.
   *(Corregido el 9/12/2026: dos publicaciones decían 25 acciones. Eran 30.)*
   *(El 15/12/2026 volvió a aparecer el 25 en el par de LinkedIn e Instagram de
-  esa semana. El de Instagram se corrigió a tiempo; el de LinkedIn ya estaba
-  publicado. Esa cifra hay que mirarla en cada publicación nueva.)*
+  esa semana. El de Instagram se corrigió antes de salir; el de LinkedIn ya
+  estaba publicado y se editó ese mismo día sobre el post vivo, así que ahora
+  dice 30. Esa cifra hay que mirarla en cada publicación nueva.)*
   Ese informe lleva su NIF y nombra a la cooperativa: se lee, no se copia.
 - **Carretillas, en total: 19 acciones formativas y 144 horas**, de noviembre
   de 2024 a noviembre de 2026. **120 h en 16 acciones están en el informe de
@@ -184,6 +185,23 @@ Instagram es distinto y no tiene ese problema: Buffer gratuito permite **10 en
 cola por canal a la vez, no al mes**, y el hueco se libera en cuanto una sale.
 A dos por semana no se toca nunca ese tope.
 
+**Ninguna publicación sale sin imagen. Es prioritario.** Lo decidió él el
+15/12/2026, el día que una de LinkedIn salió con el `media_ids` vacío. En
+Typefully la imagen va en `media_ids` del post, y se sube con
+`create_media_upload` más un `PUT` del fichero en crudo —sin cabeceras, con
+`curl -T`, o da `403 SignatureDoesNotMatch`— y se espera a que
+`get_media_status` diga `ready`. En Buffer va en `assets`. **Una vez publicada,
+a una entrada de LinkedIn ya no se le puede añadir imagen**: o se borra y se
+vuelve a poner, perdiendo las reacciones y el enlace, o se mete la imagen en un
+comentario. Por eso se mira antes, no después.
+
+**Antes de que salga nada, se repasa entero.** Las dos redes, publicación por
+publicación, y de cada una: que lleve imagen con su texto alternativo; que las
+cifras cuadren con el §4; que la negrita no tenga tildes rotas, con
+`python3 -I .claude/scripts/negrita.py check`; que las fechas y los códigos
+estén bien; y si lleva primer comentario, que también. No vale mirar solo lo
+que se acaba de escribir: cuenta todo lo que aún no ha salido.
+
 ## 8 · Entorno
 
 - **Playwright y Chromium están en `python3.13`**, no en `python3` (3.11). Con
@@ -201,7 +219,18 @@ A dos por semana no se toca nunca ese tope.
   **tampoco** boe.es. Una sesión ya arrancada **no se puede cambiar de entorno**.
   Mientras no se añada el host en Ajustes, la vía que funciona es la que usó él
   el 9/12/2026: **descargar el PDF del BOE y adjuntarlo**. Se lee igual de bien
-  y evita inventar normativa de memoria.
+  y evita inventar normativa de memoria. La otra vía es pedírselo a la sesión
+  con la extensión de Chrome, que sí llega: el 15/12/2026 contrastó así el
+  BOE-A-2026-25973 y afinó dos matices de la publicación del día 18.
+- **Hay otra sesión con la extensión de Chrome, y esta no la tiene.** Desde
+  aquí no se llega ni a su ordenador ni a LinkedIn: `www.linkedin.com` no
+  resuelve, y una URL `/feed/update/` pediría estar identificado, así que
+  permitir el host tampoco serviría. Esa otra sesión sí edita los posts ya
+  publicados, y **Typefully no se entera**: guarda lo que publicó, no lo que se
+  ve ahora en LinkedIn. El 15/12/2026 su registro seguía diciendo 25 cuando el
+  post vivo ya decía 30. Si lo publicado y lo que guarda Typefully no cuadran,
+  **gana LinkedIn**, y desde aquí solo se comprueba si él lo mira o lo pega.
+  Antes de dar por malo un post publicado, hay que preguntárselo.
 - Hay una rama `media-instagram` que aloja imágenes para Buffer. **No se mezcla
   jamás con `master`**: si llegara, esas imágenes se publicarían en la web.
 - **Apps Script contra una API de Google no basta con declarar el permiso.** Se
