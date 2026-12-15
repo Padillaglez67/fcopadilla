@@ -231,6 +231,20 @@ que se acaba de escribir: cuenta todo lo que aún no ha salido.
   post vivo ya decía 30. Si lo publicado y lo que guarda Typefully no cuadran,
   **gana LinkedIn**, y desde aquí solo se comprueba si él lo mira o lo pega.
   Antes de dar por malo un post publicado, hay que preguntárselo.
+- **Typefully no deja tocar nada de un borrador ya publicado.** Cualquier
+  edición sobre un `published` se rechaza con `VALIDATION_ERROR`, ni siquiera
+  una nota en el `scratchpad_text`. Y el **primer comentario solo se aplica en
+  el momento de publicar**: sobre un post que ya existe no hay forma de
+  ponerlo desde aquí. `create_comment` son comentarios internos sobre el
+  borrador, que no salen a la red, y `create_engagement` programa otro
+  borrador que **cita** al primero, que no es lo mismo que comentarlo.
+- **La publicación del 15/12/2026 que guarda Typefully ya no existe.** Salió
+  a las 9:30 con 25 acciones en vez de 30 y 400 horas, sin imagen y sin primer
+  comentario, porque su borrador tenía `media_ids` vacío y `settings` a null.
+  Él la borró y la volvió a publicar a mano ese día, con la cifra corregida,
+  con la tarjeta `ig/9-credito-fundae.png` y con el comentario puesto. **La
+  buena es `https://lnkd.in/p/e9umqAwc`**; el `urn:li:share:7538535853829144576`
+  que sigue guardando Typefully apunta a una entrada borrada.
 - Hay una rama `media-instagram` que aloja imágenes para Buffer. **No se mezcla
   jamás con `master`**: si llegara, esas imágenes se publicarían en la web.
 - **Apps Script contra una API de Google no basta con declarar el permiso.** Se
