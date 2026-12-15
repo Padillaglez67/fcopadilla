@@ -185,6 +185,19 @@ Instagram es distinto y no tiene ese problema: Buffer gratuito permite **10 en
 cola por canal a la vez, no al mes**, y el hueco se libera en cuanto una sale.
 A dos por semana no se toca nunca ese tope.
 
+**Fotos con IA contra infografías en Instagram.** Medido el 15/12/2026 sobre
+la tanda que arrancó el 23/11. Van por delante las **fotos generadas con IA**:
+48,5 vistas, 19 personas y 2 reacciones de media, contra 30,3 vistas, 13,3
+personas y 0,3 reacciones de las infografías. Y eso con las infografías
+llevando de media más días publicadas, que juega a su favor.
+**No es concluyente**: son dos publicaciones contra tres, con 11 a 21 personas
+alcanzadas, donde un solo «me gusta» mueve la interacción seis puntos, y el
+tema cambia a la vez que la imagen —«Tres errores» es un gancho y «los trece
+módulos» una lista densa—. Lo decidido el 15/12/2026: **se sigue alternando y
+se vuelve a medir a finales de enero de 2027**, con cinco o seis de cada. Con
+11 a 21 personas por publicación, lo que de verdad mueve la aguja no es el
+tipo de imagen sino el tamaño de la cuenta.
+
 **Ninguna publicación sale sin imagen. Es prioritario.** Lo decidió él el
 15/12/2026, el día que una de LinkedIn salió con el `media_ids` vacío. En
 Typefully la imagen va en `media_ids` del post, y se sube con
