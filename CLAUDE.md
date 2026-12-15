@@ -185,6 +185,23 @@ Instagram es distinto y no tiene ese problema: Buffer gratuito permite **10 en
 cola por canal a la vez, no al mes**, y el hueco se libera en cuanto una sale.
 A dos por semana no se toca nunca ese tope.
 
+**Ninguna publicación sale sin imagen. Es prioritario.** Lo decidió él el
+15/12/2026, el día que una de LinkedIn salió con el `media_ids` vacío. En
+Typefully la imagen va en `media_ids` del post, y se sube con
+`create_media_upload` más un `PUT` del fichero en crudo —sin cabeceras, con
+`curl -T`, o da `403 SignatureDoesNotMatch`— y se espera a que
+`get_media_status` diga `ready`. En Buffer va en `assets`. **Una vez publicada,
+a una entrada de LinkedIn ya no se le puede añadir imagen**: o se borra y se
+vuelve a poner, perdiendo las reacciones y el enlace, o se mete la imagen en un
+comentario. Por eso se mira antes, no después.
+
+**Antes de que salga nada, se repasa entero.** Las dos redes, publicación por
+publicación, y de cada una: que lleve imagen con su texto alternativo; que las
+cifras cuadren con el §4; que la negrita no tenga tildes rotas, con
+`python3 -I .claude/scripts/negrita.py check`; que las fechas y los códigos
+estén bien; y si lleva primer comentario, que también. No vale mirar solo lo
+que se acaba de escribir: cuenta todo lo que aún no ha salido.
+
 ## 8 · Entorno
 
 - **Playwright y Chromium están en `python3.13`**, no en `python3` (3.11). Con
