@@ -103,7 +103,23 @@ corrige la web**.
   Y/O TUTOR. No confundirlo con el apartado PARTICIPANTE del mismo informe, que
   son 8 acciones y es formación que recibió él, no que impartiera.
   *(Corregido el 9/12/2026: dos publicaciones decían 25 acciones. Eran 30.)*
+  *(El 15/12/2026 volvió a aparecer el 25 en el par de LinkedIn e Instagram de
+  esa semana. El de Instagram se corrigió a tiempo; el de LinkedIn ya estaba
+  publicado. Esa cifra hay que mirarla en cada publicación nueva.)*
   Ese informe lleva su NIF y nombra a la cooperativa: se lee, no se copia.
+- **Carretillas, en total: 19 acciones formativas y 144 horas**, de noviembre
+  de 2024 a noviembre de 2026. **120 h en 16 acciones están en el informe de
+  FUNDAE**; las otras **24 h, en 3 acciones, van por factura y no por FUNDAE**:
+  20 h de Seguridad y manipulación de cargas y 1 h de reciclaje con **ESCOLA**
+  (2025), y 3 h con **Formación Global de Calidad** (noviembre de 2026). Salen
+  de cinco facturas que él revisó el 15/12/2026 y confirmó por escrito que las
+  20 h de ESCOLA son de carretillas. **No se publican las fechas de día de las
+  de ESCOLA**: el mes nunca llegó a confirmarse, y esos días coinciden con las
+  190 h de Ofimática en Vilaflor. Con el año basta.
+- **Los nombres de las empresas cliente no se publican.** En las facturas
+  aparecen las empresas a cuya plantilla formó. Son terceros que no han dado
+  permiso, y a un centro no le aportan nada. Se nombra al centro que contrata
+  —Modus, Urbiola, Kala, ESCOLA, Formación Global de Calidad—, nunca al cliente.
 
 ## 5 · Flujo de trabajo
 
