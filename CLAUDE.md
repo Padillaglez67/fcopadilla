@@ -107,6 +107,14 @@ corrige la web**.
   esa semana. El de Instagram se corrigió antes de salir; el de LinkedIn ya
   estaba publicado y se editó ese mismo día sobre el post vivo, así que ahora
   dice 30. Esa cifra hay que mirarla en cada publicación nueva.)*
+  *(Corregido el 19/12/2026: la portada llevaba semanas diciendo «mi informe de
+  FUNDAE recoge 25 acciones formativas y 270 horas», que es atribuir al informe
+  firmado una cifra que no contiene, y lo repetía en la tarjeta de formación
+  bonificada. Mientras tanto `cursos.html` decía 30 y 400 en la misma web. **El
+  25 y las 270 solo son correctos en el currículo y en la nota de `cursos.html`
+  que los explica**: son las mismas cifras descontando las cinco ediciones ya
+  listadas aparte. En cualquier otro sitio, y sobre todo si la frase dice «mi
+  informe de FUNDAE recoge», son 30 y 400.)*
   Ese informe lleva su NIF y nombra a la cooperativa: se lee, no se copia.
 - **Carretillas, en total: 19 acciones formativas y 144 horas**, de noviembre
   de 2024 a noviembre de 2026. **120 h en 16 acciones están en el informe de
