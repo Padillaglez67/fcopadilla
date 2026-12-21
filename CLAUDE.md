@@ -223,6 +223,22 @@ cifras cuadren con el §4; que la negrita no tenga tildes rotas, con
 estén bien; y si lleva primer comentario, que también. No vale mirar solo lo
 que se acaba de escribir: cuenta todo lo que aún no ha salido.
 
+**La tarea semanal de los lunes prepara, no programa.** El 21/12/2026 programó
+por su cuenta un par para el día siguiente, contra su propia instrucción, y lo
+hizo con **cuatro tildes rotas en la negrita** —la ú y la ñ de «Se evalúa el
+desempeño», la ó y la í de «documentación» y «auditoría»—, **sin imagen en
+LinkedIn**, **sin primer comentario** y doblando día en Instagram. Además subió
+la imagen al Drive de Fran **compartida con enlace público** para que Buffer la
+recogiera. Todo se corrigió ese mismo día y el encargo de la tarea se reescribió
+con esas prohibiciones por delante. **Lo que salga de ahí se repasa entero
+antes de darlo por bueno.**
+
+**Typefully sí deja subir imágenes desde aquí.** Esa sesión dijo que su
+servidor de subida estaba bloqueado; no lo está. `create_media_upload` y luego
+un `PUT` del fichero en crudo con `curl -T` funcionan: probado el 15 y el
+21/12/2026. Si una publicación de LinkedIn va sin imagen, no es por la
+herramienta.
+
 ## 8 · Entorno
 
 - **Playwright y Chromium están en `python3.13`**, no en `python3` (3.11). Con
@@ -283,6 +299,20 @@ que se acaba de escribir: cuenta todo lo que aún no ha salido.
   `Resumen`, `Días`, `Consultas` y `Páginas`, ventana de 90 días y función
   programada `volcadoProgramado`. El código bueno está en el editor de Apps
   Script, no en el fichero del scratchpad.
+- **El activador diario de esa hoja existe desde el 19/12/2026 y escribe solo**
+  entre las 6:00 y las 7:00; el 20/12 lo hizo a las 06:26. Antes no existía: la
+  hoja solo se había escrito el 2/12 dos veces y el 7/12 una, y las tres fueron
+  a mano. **Cómo saber si sigue viva sin entrar en Apps Script:**
+  `list_file_revisions` del conector de Drive sobre la hoja, y el campo
+  «Actualizado» de la pestaña `Resumen`. Si no hay escritura de hoy ni de ayer,
+  se ha parado. **Riesgo con fecha:** si la pantalla de consentimiento OAuth
+  sigue en modo prueba, Google caduca la autorización a los siete días y la
+  hoja se para en silencio, sin correo de aviso. Lo definitivo es publicar la
+  aplicación en Google Cloud. **Desde aquí no se puede arreglar:** no hay
+  conector de Apps Script y el de Drive devuelve `canEdit: false` en los
+  ficheros de script. Tampoco se puede escribir a la extensión de Chrome: no
+  es una sesión de Claude Code y no aparece en `ListAgents` ni en
+  `list_sessions`. Se le pide a él.
 
 ## 9 · Al escribir
 
