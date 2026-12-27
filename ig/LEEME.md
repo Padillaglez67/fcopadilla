@@ -65,11 +65,16 @@ Tarjetas de 1080 × 1080 compuestas con HTML y capturadas con Chromium. Hay
 #### 3a · Estilo del sitio — para LinkedIn
 
 `5-mf1005-cierre.png`, `6-mf0233-ofimatica.png`, `7-ofimatica-con-ia.png`,
-`8-valor-anadido.png`, `9-credito-fundae.png`
+`8-valor-anadido.png`, `9-credito-fundae.png`, `14-acreditar-linkedin.png`
 
 Usan las tipografías y los colores del propio sitio: fondo `#010b1b`, cian
 `#5dc8e1`, blanco `#f3f3f4`, gris `#9a9ea4` y verde `#93c761`, con un **margen
 de 62 px** a cada lado, que es el de la tarjeta original del COMM0042.
+
+El HTML de la `14` está aquí al lado, en `14-acreditar-linkedin.html`, con las
+tipografías en `assets/fonts/`. Se compone con Chromium a 1080 × 1080 y
+`device_scale_factor` 1; la ruta del ejecutable se busca con glob sobre
+`/opt/pw-browsers/`, nunca a mano.
 
 #### 3b · Azul marino y ámbar — para Instagram
 
@@ -93,6 +98,15 @@ Las dos excepciones se corrigieron el 27/12/2026, cuando él lo pidió:
 del 29 iba a repetirla, así que ahora lleva la `12`; y `5-mf1005-cierre.png`
 está en la publicación de LinkedIn del 7 de enero, así que la de Instagram del
 8 lleva la `13`.
+
+**Y tampoco se repite el texto.** Lo añadió él ese mismo día: «que no se repita
+ni imagen ni post». Vale sobre todo cuando se escribe la versión de una red a
+partir de la de la otra, que es cuando sale sola una paráfrasis. El primer
+borrador de la `14` reaprovechaba cinco frases casi literales de la publicación
+de Instagram del 12 de enero —la cafetería, el móvil, «no regalo aprobados»— y
+hubo que rehacerlo entero con otro ángulo. La comprobación es barata: contar
+las secuencias de cinco palabras que comparten los dos textos. Tienen que ser
+cero.
 
 **Estas van con `isAiGenerated` a `false`.** No son fotografías de nada: son
 texto compuesto, igual que un cartel. Marcarlas como generadas con IA sería
