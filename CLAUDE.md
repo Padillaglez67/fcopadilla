@@ -220,8 +220,19 @@ comentario. Por eso se mira antes, no después.
 publicación, y de cada una: que lleve imagen con su texto alternativo; que las
 cifras cuadren con el §4; que la negrita no tenga tildes rotas, con
 `python3 -I .claude/scripts/negrita.py check`; que las fechas y los códigos
-estén bien; y si lleva primer comentario, que también. No vale mirar solo lo
-que se acaba de escribir: cuenta todo lo que aún no ha salido.
+estén bien; que la imagen no se haya usado ya; y si lleva primer comentario,
+que también. No vale mirar solo lo que se acaba de escribir: cuenta todo lo que
+aún no ha salido.
+
+**Ninguna imagen se repite entre publicaciones.** Lo pidió él el 27/12/2026, al
+ver que la tarjeta de las cinco fases iba a salir dos veces: en LinkedIn el 22
+de diciembre y en Instagram el 29. Cada publicación lleva la suya, **también
+cuando las dos redes cuentan lo mismo**, que es justo donde se cuela la
+repetición, porque el par se escribe de una vez. Ya se hizo bien con el crédito
+de FUNDAE, que tiene una tarjeta para LinkedIn (`ig/9-credito-fundae.png`) y
+otra distinta para Instagram (`ig/10-credito-fundae-instagram.png`). Antes de
+dar por buena una cola hay que comparar la imagen de cada pendiente con las que
+ya salieron en **las dos redes**, no solo en la suya.
 
 **La tarea semanal de los lunes prepara, no programa.** El 21/12/2026 programó
 por su cuenta un par para el día siguiente, contra su propia instrucción, y lo
@@ -232,6 +243,16 @@ la imagen al Drive de Fran **compartida con enlace público** para que Buffer la
 recogiera. Todo se corrigió ese mismo día y el encargo de la tarea se reescribió
 con esas prohibiciones por delante. **Lo que salga de ahí se repasa entero
 antes de darlo por bueno.**
+
+**Hay semanas en las que no se prepara nada, y es el resultado correcto.**
+Decidido el 27/12/2026. En LinkedIn publica un jueves por semana, así que la
+tarea de los lunes mira **primero** qué jueves están libres: si el primero libre
+está a **más de tres semanas vista**, esa semana no prepara nada y lo dice en
+una línea. Preparar con seis semanas de antelación deja la actualidad vieja
+antes de salir y amontona material sin hueco. Con el calendario de ese día
+—los cuatro jueves de enero ocupados y el primero libre el 11 de febrero—
+quedan sin preparar el 28 de diciembre y el 4, 11 y 18 de enero. El tope de 7
+al mes sigue valiendo: son dos límites distintos y se cumplen los dos.
 
 **Typefully sí deja subir imágenes desde aquí.** Esa sesión dijo que su
 servidor de subida estaba bloqueado; no lo está. `create_media_upload` y luego
