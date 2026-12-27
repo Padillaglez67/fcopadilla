@@ -59,13 +59,40 @@ la pantalla de la cuarta viñeta. Está arreglada en la copia de aquí.
 
 ### 3 · Infografías
 
-`5-mf1005-cierre.png`, `6-mf0233-ofimatica.png`, `7-ofimatica-con-ia.png`,
-`8-valor-anadido.png`
+Tarjetas de 1080 × 1080 compuestas con HTML y capturadas con Chromium. Hay
+**dos familias, y no se mezclan en la misma publicación**.
 
-Tarjetas de 1080 × 1080 compuestas con HTML y capturadas con Chromium. Usan las
-tipografías y los colores del propio sitio: fondo `#010b1b`, cian `#5dc8e1`,
-blanco `#f3f3f4`, gris `#9a9ea4` y verde `#93c761`, con un **margen de 62 px**
-a cada lado, que es el de la tarjeta original del COMM0042.
+#### 3a · Estilo del sitio — para LinkedIn
+
+`5-mf1005-cierre.png`, `6-mf0233-ofimatica.png`, `7-ofimatica-con-ia.png`,
+`8-valor-anadido.png`, `9-credito-fundae.png`
+
+Usan las tipografías y los colores del propio sitio: fondo `#010b1b`, cian
+`#5dc8e1`, blanco `#f3f3f4`, gris `#9a9ea4` y verde `#93c761`, con un **margen
+de 62 px** a cada lado, que es el de la tarjeta original del COMM0042.
+
+#### 3b · Azul marino y ámbar — para Instagram
+
+`10-credito-fundae-instagram.png`, `11-metodologia-5-fases.png`,
+`12-metodologia-instagram.png`, `13-mf1005-instagram.png`
+
+Fondo en degradado de `#0C2140` a `#071324` con trama de puntos, ámbar
+`#FBBF24`, tipografía Inter, **margen de 80 px** a cada lado y franja ámbar
+inferior de 110 px. El HTML con el que se componen las dos últimas está en el
+bloc de notas de la sesión, no aquí.
+
+#### La regla que hay detrás
+
+**Una imagen no sale dos veces.** Cuando una misma noticia va a las dos redes
+—que es lo normal—, LinkedIn lleva la del punto 3a e Instagram la del 3b. El
+crédito de FUNDAE se hizo así: `9-credito-fundae.png` en LinkedIn el 15/12/2026
+y `10-credito-fundae-instagram.png` en Instagram el 17.
+
+Las dos excepciones se corrigieron el 27/12/2026, cuando él lo pidió:
+`11-metodologia-5-fases.png` salió en LinkedIn el 22/12 y el par de Instagram
+del 29 iba a repetirla, así que ahora lleva la `12`; y `5-mf1005-cierre.png`
+está en la publicación de LinkedIn del 7 de enero, así que la de Instagram del
+8 lleva la `13`.
 
 **Estas van con `isAiGenerated` a `false`.** No son fotografías de nada: son
 texto compuesto, igual que un cartel. Marcarlas como generadas con IA sería
