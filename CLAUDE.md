@@ -234,6 +234,17 @@ otra distinta para Instagram (`ig/10-credito-fundae-instagram.png`). Antes de
 dar por buena una cola hay que comparar la imagen de cada pendiente con las que
 ya salieron en **las dos redes**, no solo en la suya.
 
+**Y tampoco se repite el texto.** Lo añadió él ese mismo 27/12/2026, con las
+mismas palabras: «que no se repita ni imagen ni post». La trampa está en
+escribir la versión de una red mirando la de la otra: sale una paráfrasis que
+parece nueva y no lo es. Ese día pasó con la publicación de LinkedIn del 11 de
+febrero, escrita a partir de la de Instagram del 12 de enero: repetía cinco
+frases casi literales —la cafetería, el móvil, «no regalo aprobados»— y hubo
+que rehacerla entera con otro ángulo. **Dos redes que cuentan el mismo tema
+necesitan dos textos distintos, no dos redacciones del mismo.** La
+comprobación es barata: contar las secuencias de cinco palabras que comparten
+los dos textos, y exigir cero.
+
 **La tarea semanal de los lunes prepara, no programa.** El 21/12/2026 programó
 por su cuenta un par para el día siguiente, contra su propia instrucción, y lo
 hizo con **cuatro tildes rotas en la negrita** —la ú y la ñ de «Se evalúa el
@@ -249,10 +260,18 @@ Decidido el 27/12/2026. En LinkedIn publica un jueves por semana, así que la
 tarea de los lunes mira **primero** qué jueves están libres: si el primero libre
 está a **más de tres semanas vista**, esa semana no prepara nada y lo dice en
 una línea. Preparar con seis semanas de antelación deja la actualidad vieja
-antes de salir y amontona material sin hueco. Con el calendario de ese día
-—los cuatro jueves de enero ocupados y el primero libre el 11 de febrero—
-quedan sin preparar el 28 de diciembre y el 4, 11 y 18 de enero. El tope de 7
-al mes sigue valiendo: son dos límites distintos y se cumplen los dos.
+antes de salir y amontona material sin hueco. Con el calendario del 27/12/2026
+—los cuatro jueves de enero ocupados, y el 11 de febrero ocupado también desde
+esa tarde, con la publicación de «lo que un certificado hace y lo que no»— el
+primer jueves libre es el **18 de febrero**, así que quedan sin preparar el 28
+de diciembre y el 4, 11, 18 y 25 de enero. El tope de 7 al mes sigue valiendo:
+son dos límites distintos y se cumplen los dos.
+
+Ese calendario es una foto de un día, no una verdad: **la tarea lo comprueba
+con `list_drafts` antes de usarlo.** En Typefully solo existe lo que ya está
+creado, y hay jueves que están apalabrados en una tarea programada sin que
+Typefully lo sepa todavía. El 21 y el 28 de enero y el 4 de febrero son de
+esos: los crea la tarea del 15 de enero, y hasta que no corra figuran libres.
 
 **Typefully sí deja subir imágenes desde aquí.** Esa sesión dijo que su
 servidor de subida estaba bloqueado; no lo está. `create_media_upload` y luego
