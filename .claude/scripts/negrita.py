@@ -20,11 +20,14 @@ import sys
 import unicodedata as ud
 
 MAY, MIN = 0x1D5D4, 0x1D5EE          # 𝗔 y 𝗮
+CIF = 0x1D7EC                        # 𝟬, sans-serif bold digit zero
 BOLD_INI, BOLD_FIN = 0x1D5D4, 0x1D607  # bloque sans-serif bold completo
 
 
 def es_negrita(ch: str) -> bool:
-    return bool(ch) and BOLD_INI <= ord(ch) <= BOLD_FIN
+    if not ch:
+        return False
+    return BOLD_INI <= ord(ch) <= BOLD_FIN or CIF <= ord(ch) <= CIF + 9
 
 
 def es_plana(ch: str) -> bool:
@@ -39,6 +42,8 @@ def negrita(texto: str) -> str:
             out.append(chr(MAY + ord(ch) - 65))
         elif "a" <= ch <= "z":
             out.append(chr(MIN + ord(ch) - 97))
+        elif "0" <= ch <= "9":
+            out.append(chr(CIF + ord(ch) - 48))
         else:
             out.append(ch)
     return "".join(out)
