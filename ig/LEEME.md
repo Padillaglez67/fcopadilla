@@ -65,16 +65,24 @@ Tarjetas de 1080 × 1080 compuestas con HTML y capturadas con Chromium. Hay
 #### 3a · Estilo del sitio — para LinkedIn
 
 `5-mf1005-cierre.png`, `6-mf0233-ofimatica.png`, `7-ofimatica-con-ia.png`,
-`8-valor-anadido.png`, `9-credito-fundae.png`, `14-acreditar-linkedin.png`
+`8-valor-anadido.png`, `9-credito-fundae.png`, `14-acreditar-linkedin.png`,
+`17-coml20-linkedin.png`
 
 Usan las tipografías y los colores del propio sitio: fondo `#010b1b`, cian
 `#5dc8e1`, blanco `#f3f3f4`, gris `#9a9ea4` y verde `#93c761`, con un **margen
 de 62 px** a cada lado, que es el de la tarjeta original del COMM0042.
 
-El HTML de la `14` está aquí al lado, en `14-acreditar-linkedin.html`, con las
-tipografías en `assets/fonts/`. Se compone con Chromium a 1080 × 1080 y
-`device_scale_factor` 1; la ruta del ejecutable se busca con glob sobre
-`/opt/pw-browsers/`, nunca a mano.
+El HTML de la `14` y el de la `17` están aquí al lado. Se componen con Chromium
+a 1080 × 1080 y `device_scale_factor` 1.
+
+**Las tipografías no están en esta rama**, sino en `assets/fonts/` de `master`,
+y el HTML las pide en `fonts/…woff2`, relativo a `ig/`. Para componer hay que
+hacer un enlace temporal y **no añadirlo al commit**:
+
+    ln -sfn /home/user/fcopadilla/assets/fonts ig/fonts
+
+Si falta, Chromium cae a las de sistema y la tarjeta sale con otra letra sin
+avisar de nada. Se comprueba con `document.fonts.size`, que tiene que dar 5.
 
 #### 3b · Azul marino y ámbar — para Instagram
 
