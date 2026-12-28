@@ -136,20 +136,22 @@ corrige la web**.
 Nada llega a `master` sin que él lo apruebe. Sin excepciones, por pequeño que
 sea el cambio.
 
-**Auditoría antes de mezclar.** Está en la skill `auditoria-web`. El script es de
-Python y necesita Playwright, que **ya no viene instalado** (ver §8). Primero se
-monta, una vez por sesión:
+**Auditoría antes de mezclar.** Está en la skill `auditoria-web`:
 
 ```bash
-# $V va en el bloc de notas de la sesión, cuya ruta da el propio entorno
-V="$SCRATCHPAD/venv-audit"
-python3.13 -m venv "$V"
-$V/bin/pip install "playwright==$(node -e "console.log(require('playwright/package.json').version)")"
-PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers $V/bin/python -I \
-  .claude/skills/auditoria-web/scripts/auditoria.py
+python3.13 -I .claude/skills/auditoria-web/scripts/auditoria.py
 ```
 
 Tiene que dar **0 fallos y 0 avisos**. Si no, se arregla antes.
+
+Si eso da **`ModuleNotFoundError: No module named 'playwright'`**, la sesión no
+arrancó en el entorno `fcopadilla` y le falta la dependencia (§8). Se instala y
+se repite:
+
+```bash
+python3.13 -m pip install --break-system-packages \
+  "playwright==$(node -e "console.log(require('playwright/package.json').version)")"
+```
 
 **El `sitemap.xml` se actualiza a mano.** Cada página que se toca necesita su
 `<lastmod>` al día. El script avisa si falta, pero no si está desactualizado.
@@ -288,29 +290,38 @@ herramienta.
 
 ## 8 · Entorno
 
-- **Playwright ya no está en Python, en ningún intérprete.** Lo estuvo en
-  `python3.13`; el 28/12/2026 se comprobó que ha desaparecido de 3.11, 3.12 y
-  3.13, y que `python3` ya es 3.13 y no 3.11. Cualquier `import playwright` da
-  `ModuleNotFoundError`, la auditoría incluida.
-- **El de Node sí está**, y es con el que se componen las tarjetas:
+- **Playwright de Python no viene en el contenedor.** Lo estuvo en
+  `python3.13`; el 28/12/2026 se comprobó que había desaparecido de 3.11, 3.12
+  y 3.13, y que `python3` ya es 3.13 y no 3.11. Sin él la auditoría no arranca,
+  así que la puerta obligatoria del §5 estaba de hecho cerrada.
+- **Desde el 28/12/2026 lo instala el guion de arranque del entorno
+  `fcopadilla`**, en la misma versión que el de Node. Esa coincidencia es
+  obligatoria: con `playwright==1.63.0` el navegador que busca es
+  `chromium-1243`, que es el que hay; con otra versión intentaría descargarse
+  uno. Por eso el guion lee la versión de Node en vez de fijarla.
+- **Solo corre si la sesión arrancó en `fcopadilla`.** Si arrancó en `Default`,
+  no está, y hay que instalarlo a mano con el comando del §5. Cambiar de
+  entorno a mitad de sesión **no** lo instala: eso mueve la red, no la máquina.
+- **`PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers` ya viene puesta** en el
+  contenedor. No hay que pasarla ni localizar el ejecutable con glob.
+- **El de Node está siempre**, y es con el que se componen las tarjetas:
   `require('playwright')` y `chromium.launch()` sin opciones, desde cualquier
-  carpeta. No hace falta localizar el ejecutable ni pasar `--no-sandbox`.
-- **Para lo que siga siendo de Python**, se monta un entorno con la **misma
-  versión que la de Node** y se le señala el navegador ya instalado con
-  `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`. El comando entero está en el §5.
-  La versión tiene que coincidir: `playwright==1.63.0` busca `chromium-1243`,
-  que es el que hay. Si no coincide, intenta descargarse otro.
-- **Ese entorno se pierde al reiniciarse el contenedor** y hay que rehacerlo
-  cada sesión. Lo definitivo es instalarlo en el guion de arranque del entorno
-  `fcopadilla`, y eso se hace desde Ajustes.
-- El proxy **bloquea frandocencia.com** desde esta sesión. Para comprobar el
-  sitio hay que servirlo en local, que es lo que hace la auditoría.
-- **`boe.es` también está bloqueado**, así que la skill
-  `consulta-boletines-oficiales` no puede leer el BOE desde aquí. Las sesiones
-  arrancan en el entorno `Default`, que solo permite `export-download.canva.com`;
-  el entorno `fcopadilla`, que es el guardado para este repositorio, permite
-  `frandocencia.com`, `www.frandocencia.com` y `padillaglez67.github.io`, y
-  **tampoco** boe.es. Una sesión ya arrancada **no se puede cambiar de entorno**.
+  carpeta y sin `--no-sandbox`.
+- **Qué se alcanza depende del entorno, y conviene arrancar en `fcopadilla`.**
+  Las sesiones arrancan en `Default`, que solo permite
+  `export-download.canva.com`: desde ahí **frandocencia.com está bloqueada** y
+  el sitio solo se puede mirar sirviéndolo en local, que es lo que hace la
+  auditoría. El entorno `fcopadilla`, el guardado para este repositorio,
+  permite `frandocencia.com`, `www.frandocencia.com` y
+  `padillaglez67.github.io`, y además trae el guion que instala Playwright.
+  **Elegirlo al abrir la sesión ahorra las dos cosas.**
+- **Una sesión ya arrancada sí se puede mover de entorno**, al contrario de lo
+  que decía aquí: `switch_environment` en modo `network_only` cambia la red en
+  segundos, con un aviso que él aprueba. Lo que **no** hace es cambiar la
+  máquina, así que el guion de arranque no se ejecuta y las variables del
+  entorno nuevo no se aplican hasta que la máquina se reemplaza.
+- **`boe.es` está bloqueado en los dos entornos**, así que la skill
+  `consulta-boletines-oficiales` no puede leer el BOE desde aquí.
   Mientras no se añada el host en Ajustes, la vía que funciona es la que usó él
   el 9/12/2026: **descargar el PDF del BOE y adjuntarlo**. Se lee igual de bien
   y evita inventar normativa de memoria. La otra vía es pedírselo a la sesión
