@@ -136,10 +136,17 @@ corrige la web**.
 Nada llega a `master` sin que él lo apruebe. Sin excepciones, por pequeño que
 sea el cambio.
 
-**Auditoría antes de mezclar.** Está en la skill `auditoria-web`:
+**Auditoría antes de mezclar.** Está en la skill `auditoria-web`. El script es de
+Python y necesita Playwright, que **ya no viene instalado** (ver §8). Primero se
+monta, una vez por sesión:
 
 ```bash
-python3.13 -I .claude/skills/auditoria-web/scripts/auditoria.py
+# $V va en el bloc de notas de la sesión, cuya ruta da el propio entorno
+V="$SCRATCHPAD/venv-audit"
+python3.13 -m venv "$V"
+$V/bin/pip install "playwright==$(node -e "console.log(require('playwright/package.json').version)")"
+PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers $V/bin/python -I \
+  .claude/skills/auditoria-web/scripts/auditoria.py
 ```
 
 Tiene que dar **0 fallos y 0 avisos**. Si no, se arregla antes.
@@ -281,11 +288,21 @@ herramienta.
 
 ## 8 · Entorno
 
-- **Playwright y Chromium están en `python3.13`**, no en `python3` (3.11). Con
-  el intérprete equivocado falla con `ImportError: cannot import name
-  '_imaging'`.
-- La ruta de Chromium **cambia entre versiones del contenedor**. Hay que
-  localizarla con glob sobre `/opt/pw-browsers/`, nunca fijarla a mano.
+- **Playwright ya no está en Python, en ningún intérprete.** Lo estuvo en
+  `python3.13`; el 28/12/2026 se comprobó que ha desaparecido de 3.11, 3.12 y
+  3.13, y que `python3` ya es 3.13 y no 3.11. Cualquier `import playwright` da
+  `ModuleNotFoundError`, la auditoría incluida.
+- **El de Node sí está**, y es con el que se componen las tarjetas:
+  `require('playwright')` y `chromium.launch()` sin opciones, desde cualquier
+  carpeta. No hace falta localizar el ejecutable ni pasar `--no-sandbox`.
+- **Para lo que siga siendo de Python**, se monta un entorno con la **misma
+  versión que la de Node** y se le señala el navegador ya instalado con
+  `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`. El comando entero está en el §5.
+  La versión tiene que coincidir: `playwright==1.63.0` busca `chromium-1243`,
+  que es el que hay. Si no coincide, intenta descargarse otro.
+- **Ese entorno se pierde al reiniciarse el contenedor** y hay que rehacerlo
+  cada sesión. Lo definitivo es instalarlo en el guion de arranque del entorno
+  `fcopadilla`, y eso se hace desde Ajustes.
 - El proxy **bloquea frandocencia.com** desde esta sesión. Para comprobar el
   sitio hay que servirlo en local, que es lo que hace la auditoría.
 - **`boe.es` también está bloqueado**, así que la skill
