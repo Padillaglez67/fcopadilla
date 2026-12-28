@@ -79,12 +79,34 @@ tipografías en `assets/fonts/`. Se compone con Chromium a 1080 × 1080 y
 #### 3b · Azul marino y ámbar — para Instagram
 
 `10-credito-fundae-instagram.png`, `11-metodologia-5-fases.png`,
-`12-metodologia-instagram.png`, `13-mf1005-instagram.png`
+`12-metodologia-instagram.png`, `13-mf1005-instagram.png`,
+`15-modalidades-instagram.png`, `16-recurso-instagram.png`
 
 Fondo en degradado de `#0C2140` a `#071324` con trama de puntos, ámbar
 `#FBBF24`, tipografía Inter, **margen de 80 px** a cada lado y franja ámbar
-inferior de 110 px. El HTML con el que se componen las dos últimas está en el
-bloc de notas de la sesión, no aquí.
+inferior de 110 px.
+
+**La plantilla está aquí desde el 28/12/2026**, en `_plantilla-instagram.html`,
+con los marcadores `__PILDORA__`, `__T1__`, `__T2__`, `__LEDE__` y `__FILAS__`.
+La `15` y la `16` se componen con ella y su HTML está al lado. Antes el HTML
+vivía en el bloc de notas de la sesión y se perdió al reiniciarse el
+contenedor, que es justo por lo que ahora se guarda aquí.
+
+Dos cosas que cuestan un rato si no se saben:
+
+- **Playwright ya no está en `python3.13`.** En este contenedor solo está el de
+  Node: `require('playwright')` y `chromium.launch()` sin opciones, desde
+  cualquier carpeta. No hace falta buscar el ejecutable con glob ni pasar
+  `--no-sandbox`. La familia 3a, la de LinkedIn, sí se compuso con el de Python
+  cuando existía.
+- **La franja ámbar necesita `flex:0 0 110px`**, no `height:110px`. Con
+  `height` el contenedor flex la encoge y se queda en 82 px.
+
+Inter está instalada en el contenedor, así que basta con pedirla por nombre.
+Se compone a 1080 × 1080 con `deviceScaleFactor` 1. Al terminar hay que mirar
+tres medidas: márgenes de 80 px iguales a los dos lados, franja de 110 px
+exactos y `document.body.scrollHeight` igual a 1080, que es lo que delata un
+desbordamiento.
 
 #### La regla que hay detrás
 
