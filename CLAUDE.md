@@ -84,6 +84,14 @@ corrige la web**.
 - **13 módulos formativos.** El MF1005_3 se repite en tres certificados.
 - **No está acreditado para el MF1006_2** de inglés profesional. Se dice de
   frente; no se omite.
+- **COML0008: dos fechas, y las dos son ciertas.** Se solicitó el 5/01/2026 y la
+  Subdirección de Formación la **denegó el 12/01/2026**. Él recurrió en alzada el
+  27/01/2026, y la Dirección del SCE **estimó el recurso**: esa resolución se
+  **firmó el 12/02/2026** y se **registró el 18/02/2026 con el número 1133/2026**.
+  La web da la fecha de firma y añade la del registro; su informe al SCE da la del
+  registro. **No es una contradicción y no hay que preguntársela.**
+  *(Comprobado el 29/12/2026 sobre el PDF registrado que le envió el SCE, no sobre
+  una copia. Ese PDF lleva su NIF: se lee, no se copia.)*
 - **Asesor y evaluador del PEAC** en el estándar ECP0432_1 desde junio de 2026.
 - **31 años en logística de almacén**, de 1990 a 2021, en un alta continua.
   Docente desde 2023.
