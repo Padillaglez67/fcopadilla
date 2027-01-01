@@ -95,6 +95,25 @@ corrige la web**.
 - **Asesor y evaluador del PEAC** en el estándar ECP0432_1 desde junio de 2026.
 - **31 años en logística de almacén**, de 1990 a 2021, en un alta continua.
   Docente desde 2023.
+- **Su vida laboral empieza el 1 de marzo de 1990, no en 1989.** Informe de la
+  Tesorería General emitido el 1/01/2027: **13.837 días en alta, 37 años, 10
+  meses y 19 días**; descontados 539 de pluriempleo, **13.298 computables, 36
+  años, 4 meses y 29 días**. El alta más antigua de todo el informe es la de la
+  cooperativa farmacéutica, del 1/03/1990, y dura 11.530 días: de ahí salen los
+  31 años y 7 meses que la web redondea a 31.
+  **El 37 de la web es correcto** —lo dan tanto los días en alta como el
+  calendario desde 1990— y **será 38 el 1 de marzo de 2028**, no antes. El
+  1/01/2027 había una tarea programada para ponerlo en 38 ese mismo día; se
+  paró.
+  *(Corregido el 1/01/2027: las fichas decían «desde 1989». Ese año es el del
+  curso de Vendedor de Comercio del Ministerio de Trabajo, 200 h, y **Galerías
+  Preciados fueron las prácticas de ese curso, no un contrato** —él lo confirmó
+  ese día—. Por eso salió del apartado de trayectoria del currículo y pasó a
+  figurar junto al curso. El rango «Formación complementaria · 1989 — 2025» sí
+  es correcto y no se toca.)*
+  Ese informe lleva su DNI, su número de la Seguridad Social, su domicilio y su
+  teléfono, nombra a la cooperativa y recoge periodos de subsidio: se lee, no se
+  copia, y de los periodos no se publica nada de lo que puedan deducirse.
 - **COML20: 250 horas certificadas** por informe firmado del Servicio Canario
   de Empleo de 13/12/2026. Son dos ediciones de 125 h, y **cada una con un
   centro distinto**: el curso 25-38/007516 con ICADEPRO SL Unipersonal, del
@@ -105,24 +124,37 @@ corrige la web**.
   *(Corregido el 13/12/2026: la web daba los dos cursos a ICADEPRO, ponía el
   4 de noviembre como fin del segundo y solo contaba 125 horas certificadas.)*
   Ese informe lleva su DNI: se lee, no se copia.
-- **FUNDAE, como formador o tutor: 30 acciones formativas y 400 horas.** De
-  ellas, **16 de carretillas elevadoras, 120 horas**. Contadas una a una sobre
-  el «Informe Global» de la Fundación Estatal del 9/12/2026, apartado FORMADOR
-  Y/O TUTOR. No confundirlo con el apartado PARTICIPANTE del mismo informe, que
-  son 8 acciones y es formación que recibió él, no que impartiera.
-  *(Corregido el 9/12/2026: dos publicaciones decían 25 acciones. Eran 30.)*
-  *(El 15/12/2026 volvió a aparecer el 25 en el par de LinkedIn e Instagram de
-  esa semana. El de Instagram se corrigió antes de salir; el de LinkedIn ya
-  estaba publicado y se editó ese mismo día sobre el post vivo, así que ahora
-  dice 30. Esa cifra hay que mirarla en cada publicación nueva.)*
-  *(Corregido el 19/12/2026: la portada llevaba semanas diciendo «mi informe de
-  FUNDAE recoge 25 acciones formativas y 270 horas», que es atribuir al informe
-  firmado una cifra que no contiene, y lo repetía en la tarjeta de formación
-  bonificada. Mientras tanto `cursos.html` decía 30 y 400 en la misma web. **El
-  25 y las 270 solo son correctos en el currículo y en la nota de `cursos.html`
-  que los explica**: son las mismas cifras descontando las cinco ediciones ya
-  listadas aparte. En cualquier otro sitio, y sobre todo si la frase dice «mi
-  informe de FUNDAE recoge», son 30 y 400.)*
+- **FUNDAE, como formador o tutor: 25 acciones formativas y 270 horas de
+  tutoría**, 230 presenciales y 40 en teleformación. De ellas, **16 de
+  carretillas elevadoras, 120 horas**. Contadas una a una sobre el «Informe
+  Global» de la Fundación Estatal, apartado FORMADOR Y/O TUTOR. No confundirlo
+  con el apartado PARTICIPANTE del mismo informe, que son 8 acciones y es
+  formación que recibió él, no que impartiera.
+  *(Corregido el 1/01/2027, y esto deja sin efecto todo lo que esta ficha decía
+  antes sobre 30 y 400. **El 30 y el 400 no aparecen en ninguna página del
+  informe.** Sumaban al 25/270 las tres ediciones del COML019PO y las dos del
+  COMT07, que no van por FUNDAE. Confirmado por tres vías: el PDF del informe
+  leído entero, la suma entrada por entrada, y el apartado 6 del informe de
+  actualización curricular que él mandó al SCE el 18/12/2026, que dice «25
+  acciones impartidas o tutorizadas y 270 horas de tutoría» y lo desglosa por
+  años —2026: 4 y 34 · 2025: 8 y 78 · 2024: 13 y 158—. **El 400 no se puede
+  sostener ni reatribuyendo esas cinco ediciones**: las tres del COML019PO no
+  tienen alta en la vida laboral, ni entrada en FUNDAE, ni factura, ni acta; el
+  propio informe al SCE pide solicitarlas.)*
+  *(Lo detectó Kai el 1/01/2027. Se equivocó en dónde: dijo que la portada
+  estaba bien y fallaba `cursos.html`, y en realidad las dos estaban mal. El
+  único sitio que ya daba bien la cifra grande era el CV.)*
+  **Cómo se metió el 30, para no repetirlo.** El 9/12/2026 se «corrigieron» dos
+  publicaciones que decían 25 poniéndoles 30; el 15/12 se volvió a hacer sobre
+  el post vivo de LinkedIn; y el 19/12 se cambió la portada de 25/270 a 30/400
+  creyendo que el 25 solo valía en el currículo. **Las tres veces se corrigió
+  hacia el dato falso**, y cada una dejó escrita una nota que reforzaba la
+  siguiente. La cifra nunca se volvió a contar sobre el PDF hasta el 1/01/2027.
+  Si alguna vez parece que el 25 está mal, **se cuenta el informe otra vez antes
+  de tocar nada**, no se mira lo que dice esta ficha.
+  **Hay dos publicaciones vivas con el 30 y no se pueden arreglar**: la de
+  Instagram del 17/12/2026 y la de LinkedIn que él republicó a mano el
+  15/12/2026. Las nuevas llevan 25 y 270.
   Ese informe lleva su NIF y nombra a la cooperativa: se lee, no se copia.
 - **Carretillas, en total: 19 acciones formativas y 144 horas**, de noviembre
   de 2024 a noviembre de 2026. **120 h en 16 acciones están en el informe de
