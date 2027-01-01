@@ -1,0 +1,5 @@
+# El PDF del curriculo se genera a partir de assets/docs/cv/index.html y se le
+# entrega a Fran directamente. NO entra en el repositorio: si llegara a master,
+# GitHub Pages lo serviria en frandocencia.com y Google volveria a indexar una
+# URL del curriculo, que es justo lo que se pidio retirar de Search Console.
+CV-*.pdf
