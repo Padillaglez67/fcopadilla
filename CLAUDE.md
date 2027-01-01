@@ -72,6 +72,21 @@ corrige la web**.
   un **certificado profesional de Grado C**; así lo dice su acta de evaluación
   final. Él lo confirmó el 14/12/2026. **No se renombra la web entera:** cada
   sitio lleva el nombre que le toca.
+- **«FCT» no es el nombre del módulo de prácticas de sus certificados.** Son
+  tres regímenes con tres nombres, y cada uno vale solo en el suyo:
+  - **FP reglada**, antes de la LO 3/2022: **FCT**, formación en centros de
+    trabajo. **Él no ha hecho ninguna**, así que esta palabra no va en su web.
+  - **Certificados de profesionalidad**, RD 34/2008 art. 5 bis, desarrollado
+    por la Orden ESS/1897/2013: **módulo de formación práctica en centros de
+    trabajo**, también llamado de prácticas profesionales no laborales. **Es el
+    suyo**: las de Última Informática (IFCT0209, 2017) y las de Héctor Móviles
+    (telefonía y redes locales, 2016).
+  - **Certificados profesionales**, RD 659/2023: **formación en empresa u
+    organismo equiparado**, con siglas distintas según la comunidad —FEOE,
+    FFEOE en Andalucía, FEM en Cantabria—.
+  *(Comprobado el 1/01/2027 por búsqueda web. Él dijo que eran FCT y pidió que
+  se verificara; no lo son. En la web se escribe «prácticas en empresas», que
+  es cierto en los tres casos suyos, y el nombre largo donde hay sitio.)*
 - **La fecha de cierre de un acta la pone el centro, no él.** Él firma con
   certificado digital y lo que consta es la fecha de la firma. Una casilla de
   cierre en blanco no es un fallo suyo y no hay que avisarle de ella.
