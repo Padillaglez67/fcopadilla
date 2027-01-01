@@ -329,6 +329,28 @@ necesitan dos textos distintos, no dos redacciones del mismo.** La
 comprobación es barata: contar las secuencias de cinco palabras que comparten
 los dos textos, y exigir cero.
 
+**Lo ya publicado no se arregla, pero cuenta para no repetirse.** Él lo dejó
+dicho el 1/01/2027: «las publicaciones anteriores a hoy ya están publicadas y
+ya no tienen remedio, y no debemos repetir ni publicaciones, ni imágenes
+iguales ni post iguales». Son dos cosas y las dos importan. Una: de lo que ya
+salió **no se propone ninguna corrección**; se da por cerrado, como las dos
+publicaciones con el 30. Otra: **el histórico entero es la lista contra la que
+se comprueba** si algo se repite, no solo lo que sigue en cola. Ahí se falló el
+27/12/2026 —se comparó cada pareja contra su pareja y se escapó la del 14 de
+enero, porque su mitad de Instagram ya estaba publicada y no figuraba en la
+cola—. **Se compara contra todo lo publicado en las dos redes, no contra lo
+pendiente.**
+
+*(Caso resuelto el 1/01/2027, y sirve de patrón: la pieza de Canva «Tres
+errores que veo en todos los almacenes», diseño `DAHb1HmOuM8`, llevaba meses
+sin programar porque sus tres puntos ya habían salido en la publicación de
+Instagram del 1 de diciembre. No se podía publicar y tampoco había que tirarla:
+se reaprovechó la maqueta con un tema verificado y sin usar —los tres nombres
+del módulo de prácticas según el régimen, §3—, y se retituló «Los tres nombres
+de las prácticas · FPE». **Queda preparada y sin programar**, como manda este
+apartado. Una pieza que no puede publicarse por repetida se reescribe; no se
+programa «total, es de otra red».)*
+
 **La tarea semanal de los lunes prepara, no programa.** El 21/12/2026 programó
 por su cuenta un par para el día siguiente, contra su propia instrucción, y lo
 hizo con **cuatro tildes rotas en la negrita** —la ú y la ñ de «Se evalúa el
@@ -456,6 +478,15 @@ herramienta.
   ficheros de script. Tampoco se puede escribir a la extensión de Chrome: no
   es una sesión de Claude Code y no aparece en `ListAgents` ni en
   `list_sessions`. Se le pide a él.
+  *(Cerrado el 1/01/2027: él confirmó que lo de Google Cloud y lo de Search
+  Console ya lo hizo con la extensión de Chrome. **No se lo vuelvas a sacar
+  como pendiente.** Si la hoja deja de escribirse, se comprueba con
+  `list_file_revisions` y se le avisa, que es otra cosa.)*
+- **Lo de los cuatro datos del CV del SCE está retirado.** Número de curso,
+  código de especialidad, situación laboral y código postal: él dijo el
+  1/01/2027 «olvídalo». No se le pide más.
+- **Los correos a los centros que ya le contrataron los lleva Kai**, desde el
+  1/01/2027. No es tarea de esta sesión y no se le ofrece.
 
 ## 9 · Al escribir
 
