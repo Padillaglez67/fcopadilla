@@ -211,6 +211,11 @@ corrige la web**.
 Nada llega a `master` sin que él lo apruebe. Sin excepciones, por pequeño que
 sea el cambio.
 
+**No se archiva ninguna sesión. Nunca, y tampoco se pregunta si archivarla.**
+Lo dijo él el 1/01/2027 con esas palabras: «nunca archives ninguna sesión». No
+hay excepción por sesión terminada, vacía ni duplicada. Al cerrar un trabajo se
+resume lo hecho y se para ahí; `archive_session` no se llama.
+
 **Auditoría antes de mezclar.** Está en la skill `auditoria-web`:
 
 ```bash
