@@ -84,9 +84,15 @@ corrige la web**.
   - **Certificados profesionales**, RD 659/2023: **formación en empresa u
     organismo equiparado**, con siglas distintas según la comunidad —FEOE,
     FFEOE en Andalucía, FEM en Cantabria—.
-  *(Comprobado el 1/01/2027 por búsqueda web. Él dijo que eran FCT y pidió que
-  se verificara; no lo son. En la web se escribe «prácticas en empresas», que
-  es cierto en los tres casos suyos, y el nombre largo donde hay sitio.)*
+  **Lo decidido el 1/01/2027, y no se cambia:** en la web se escribe
+  **«prácticas en empresas (FCT)»**, con el nombre largo de la norma detrás
+  donde hay sitio. Él pidió que se verificara en el BOE, se verificó por
+  búsqueda web —`boe.es` sigue bloqueado (§8)— y salió que FCT es el término de
+  la FP reglada; se le dijo, y aun así lo quiso. Tiene su razón: **en las
+  academias «FCT» es como se llama a eso de hecho**, y el CV lo lee gente de
+  academia. El nombre de la norma va al lado, así que quien vaya al real
+  decreto también lo encuentra. **No le quites el «(FCT)» creyendo que lo
+  corriges.**
 - **La fecha de cierre de un acta la pone el centro, no él.** Él firma con
   certificado digital y lo que consta es la fecha de la firma. Una casilla de
   cierre en blanco no es un fallo suyo y no hay que avisarle de ella.
