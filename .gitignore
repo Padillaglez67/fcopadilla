@@ -3,3 +3,7 @@
 # GitHub Pages lo serviria en frandocencia.com y Google volveria a indexar una
 # URL del curriculo, que es justo lo que se pidio retirar de Search Console.
 CV-*.pdf
+
+# Notas de trabajo que se le entregan a Fran y no son parte del sitio. Si
+# llegaran a master, GitHub Pages las serviria en frandocencia.com.
+prompt-para-kai.md
