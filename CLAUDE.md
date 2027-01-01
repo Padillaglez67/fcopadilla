@@ -99,6 +99,20 @@ corrige la web**.
 
 ## 4 · Datos verificados del perfil
 
+- **El currículo de enero de 2027 es la referencia del perfil.** Ante cualquier
+  duda sobre su trayectoria, sus horas o sus acreditaciones **se mira primero
+  ese currículo**, y solo si un documento oficial lo contradice se aplica el
+  orden de autoridad del §2. Lo decidió él el 1/01/2027, el día que se cotejó
+  entero contra el informe de vida laboral, el Informe Global de FUNDAE, su
+  informe de actualización curricular al SCE y las cinco facturas.
+  El fuente es `assets/docs/cv/index.html`. **El PDF no entra en el
+  repositorio** —está en `.gitignore`— porque GitHub Pages lo serviría y Google
+  volvería a indexar una URL del currículo, que es la que se pidió retirar de
+  Search Console. Se genera y se le entrega aparte, con el Playwright de Node:
+  8,5 × 11 pulgadas, `printBackground`, márgenes a cero y `preferCSSPageSize`.
+  **Tiene que seguir entrando en una sola página**, que son 1.056 px de alto
+  renderizado; si al añadir algo pasa de ahí, se recorta antes de darlo por
+  bueno. Al tocarlo hay que actualizar también el pie, que dice el mes.
 - **9 acreditaciones docentes** del Servicio Canario de Empleo: COML0110,
   COML0309, COML0210, COML0209, COML0109, ADGG0208 (solo el módulo MF0233_2),
   COML20, COML0008 y COMM0042.
